@@ -11,13 +11,24 @@
 
     <h1>🍽 Smart Food Engine</h1>
 
-    <input type="text" id="search" placeholder="Enter recipe name...">
-    <button id="searchBtn">Find Recipes</button>
+    <div class="controls">
+        <input type="text" id="search" placeholder="Enter recipe name...">
+        <button id="searchBtn">Find Recipes</button>
+        <button id="favBtn">Show Favorites ❤️</button>
+    </div>
+
+    <div class="controls">
+        <select id="sort">
+            <option value="">Sort</option>
+            <option value="az">A → Z</option>
+            <option value="za">Z → A</option>
+        </select>
+        <button id="resetBtn">Reset</button>
+    </div>
 
     <p id="loading">Loading...</p>
 
     <div id="container"></div>
-
     <div id="details"></div>
 
     <script src="script.js"></script>
