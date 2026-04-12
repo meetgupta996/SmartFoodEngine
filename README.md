@@ -52,6 +52,9 @@ The project uses **TheMealDB API** to fetch recipe data such as images, names, c
 - Higher Order Functions (`sort`, `filter`)  
 - LocalStorage  
 
+🌐 Live Demo
+https://meetgupta996.github.io/SmartFoodEngine/
+
 
 📈 Future Improvements
 - Add filter options (by category)  
